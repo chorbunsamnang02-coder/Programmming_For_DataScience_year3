@@ -18,6 +18,7 @@
 
 ### Part B
 def safe_int(text):
+    text = text.strip()
     try:
         num = float(text)
         return int(num)
